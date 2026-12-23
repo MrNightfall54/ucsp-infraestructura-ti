@@ -336,6 +336,6 @@ Qué aprendí: A crear usuarios y grupos, asignar permisos a un grupo autorizado
 
 Qué quedó pendiente y por qué: nada
 
-Enlace al commit en GitHub: pendiente
+Enlace al commit en GitHub: [Link to .md](https://github.com/MrNightfall54/ucsp-infraestructura-ti/edit/main/s04/bitacora-s04-s08-A01.md)
 
-Hash del commit: pendiente
+Hash del commit: 8ec47cc
