@@ -235,5 +235,5 @@ Se espera Permission denied al ejecutar cat sin sudo y el contenido original al 
 Qué aprendí: A interpretar permisos Linux, utilizar chmod simbólico y numérico, cambiar propietarios con chown y recuperar el acceso a un archivo de prueba.
 
 Qué quedó pendiente y por qué: nada
-Enlace al commit en GitHub: pendiente
-Hash del commit: pendiente
+Enlace al commit en GitHub: [Link to .md](https://github.com/MrNightfall54/ucsp-infraestructura-ti/edit/main/s04/bitacora-s04-s07-A01.md)
+Hash del commit: f786855
